@@ -2,7 +2,7 @@
 
 ### Aspiring Software Developer | Python Developer | Data Science Student
 
-🎓 B.Tech 3rd Year – Computer Science and Engineering (Data Science)
+🎓 B.Tech  – Computer Science and Engineering (Data Science)
 
 💻 Passionate about Python, Machine Learning, Data Science and Software Development.
 
